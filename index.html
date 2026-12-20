@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Profil professionnel de Youssef EL HSSAINI, responsable station de conditionnement.">
+  <title>Youssef EL HSSAINI — Résponsable station de conditionnement</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1b3042;
+      --muted: #61788a;
+      --blue: #285c7d;
+      --blue-light: #e7f2f9;
+      --accent: #4c9fce;
+      --paper: #fff;
+      --canvas: #f2f7fa;
+      --line: #dbe7ee;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 10% 5%, #e4f2f9 0, transparent 34rem),
+        var(--canvas);
+      color: var(--ink);
+      font: 16px/1.6 Inter, "Segoe UI", Arial, sans-serif;
+    }
+
+    a { color: inherit; }
+
+    .resume {
+      width: min(1160px, calc(100% - 40px));
+      margin: 40px auto;
+      overflow: hidden;
+      border: 1px solid rgb(40 92 125 / 6%);
+      border-radius: 22px;
+      background: var(--paper);
+      box-shadow: 0 24px 70px rgb(34 73 97 / 12%);
+    }
+
+    .hero {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      isolation: isolate;
+      overflow: hidden;
+      padding: 58px 28px 54px 7%;
+      background: linear-gradient(118deg, #eaf5fb 0%, #d9edf7 68%, #cbe5f1 100%);
+    }
+
+    .profile-photo {
+      display: block;
+      width: 186px;
+      height: 186px;
+      flex: 0 0 186px;
+      margin-left: auto;
+      object-fit: contain;
+    }
+
+    .hero-content { min-width: 0; flex: 1; }
+
+    .hero::before {
+      position: absolute;
+      inset: 0 auto 0 0;
+      z-index: 1;
+      width: 6px;
+      background: var(--accent);
+      content: "";
+    }
+
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      top: -190px;
+      right: -80px;
+      width: 440px;
+      height: 440px;
+      border: 1px solid rgb(45 105 145 / 12%);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgb(94 173 218 / 22%), transparent 68%);
+      content: "";
+    }
+
+    .eyebrow {
+      margin: 0 0 9px;
+      color: #2d6d94;
+      font-size: .79rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: #17374f;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      letter-spacing: -.035em;
+      line-height: 1.12;
+    }
+
+    .job-title {
+      max-width: 700px;
+      margin: 13px 0 0;
+      color: #476c83;
+      font-size: clamp(1.1rem, 2.7vw, 1.65rem);
+      font-weight: 500;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(245px, 30%) 1fr;
+    }
+
+    aside {
+      padding: 34px 28px 42px;
+      border-right: 1px solid #e4edf2;
+      background: #f2f8fb;
+    }
+
+    main { padding: 36px clamp(28px, 5vw, 58px) 48px; }
+
+    .side-section + .side-section { margin-top: 30px; }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin: 0 0 17px;
+      color: #234e69;
+      font-size: 1.05rem;
+      letter-spacing: -.015em;
+      line-height: 1.3;
+    }
+
+    h2::before {
+      width: 22px;
+      height: 4px;
+      flex: 0 0 22px;
+      border-radius: 999px;
+      background: var(--accent);
+      content: "";
+    }
+
+    h3 {
+      margin: 0;
+      color: #29485e;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    p { margin: 0; }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-list a { text-decoration: none; }
+    .contact-list a:hover { text-decoration: underline; }
+
+    .contact-icon {
+      display: grid;
+      width: 30px;
+      height: 30px;
+      flex: 0 0 30px;
+      place-items: center;
+      border-radius: 9px;
+      background: #e4f1f8;
+      color: #2d6f96;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .side-copy { color: #3c5363; }
+    .side-copy h3 { margin: 13px 0 4px; }
+    .side-copy h3:first-child { margin-top: 0; }
+
+    .plain-list {
+      margin: 0;
+      padding-left: 18px;
+      color: #3c5363;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tag-list li {
+      padding: 5px 10px;
+      border: 1px solid #d6e7f0;
+      border-radius: 999px;
+      background: #eaf4f9;
+      color: #315d78;
+      font-size: .9rem;
+      transition: background-color .18s ease, transform .18s ease;
+    }
+
+    .tag-list li:hover { transform: translateY(-1px); background: #dcecf5; }
+
+    .main-section + .main-section { margin-top: 33px; }
+
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 22px;
+      margin: 0 0 0 8px;
+      padding: 0 0 0 24px;
+      list-style: none;
+      border-left: 2px solid #d7e6ee;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 2px;
+    }
+
+    .timeline-item::before {
+      position: absolute;
+      top: 6px;
+      left: -32px;
+      width: 12px;
+      height: 12px;
+      border: 3px solid #fff;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent);
+      content: "";
+    }
+
+    .meta {
+      margin: 4px 0 8px;
+      color: var(--muted);
+      font-size: .93rem;
+    }
+
+    .meta strong { color: #315e7c; font-weight: 600; }
+    .timeline-item ul { margin: 7px 0 0; padding-left: 20px; color: #425563; }
+    .timeline-item li + li { margin-top: 4px; }
+
+    .software-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+      margin: 0;
+    }
+
+    .software-list div {
+      padding: 13px 15px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fbfdfe;
+      transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+    }
+
+    .software-list div:hover {
+      transform: translateY(-2px);
+      border-color: #b7d5e5;
+      box-shadow: 0 8px 20px rgb(34 73 97 / 7%);
+    }
+
+    .software-list dt {
+      margin-bottom: 4px;
+      color: #28536f;
+      font-weight: 750;
+    }
+
+    .software-list dd { margin: 0; color: #506170; font-size: .93rem; }
+
+    @media (max-width: 760px) {
+      .resume { width: min(100% - 20px, 620px); margin: 10px auto; border-radius: 16px; }
+      .hero { gap: 18px; padding: 34px 18px 35px 26px; }
+      .profile-photo { width: 112px; height: 112px; flex-basis: 112px; }
+      .hero h1 { font-size: clamp(1.35rem, 5vw, 1.65rem); }
+      .job-title { font-size: 1rem; }
+      .layout { grid-template-columns: 1fr; }
+      aside { padding: 28px 26px; }
+      main { padding: 30px 26px 38px; }
+      .side-section + .side-section { margin-top: 24px; }
+    }
+
+    @media (max-width: 420px) {
+      .software-list { grid-template-columns: 1fr; }
+      .timeline { padding-left: 19px; }
+      .timeline-item::before { left: -27px; }
+    }
+
+    @media print {
+      @page { size: A4; margin: 10mm; }
+      body { background: #fff; font-size: 10pt; }
+      .resume { width: 100%; margin: 0; box-shadow: none; }
+      .hero { padding: 25px 6%; border-radius: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .profile-photo { width: 100px; height: 100px; flex-basis: 100px; }
+      .layout { grid-template-columns: 30% 1fr; }
+      aside { padding: 22px 18px; border-right: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      main { padding: 22px 28px; }
+      .side-section + .side-section, .main-section + .main-section { margin-top: 20px; }
+      .timeline { gap: 13px; }
+      .timeline-item, .software-list div { break-inside: avoid; }
+      .resume { border: 0; border-radius: 0; box-shadow: none; }
+      .hero::after { display: none; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="resume">
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Profil professionnel</p>
+        <h1>Youssef EL HSSAINI</h1>
+        <p class="job-title">Résponsable station de conditionnement</p>
+      </div>
+      <img class="profile-photo" src="portrait.png" alt="Portrait de Youssef EL HSSAINI">
+    </header>
+
+    <div class="layout">
+      <aside aria-label="Informations et compétences">
+        <section class="side-section" aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <ul class="contact-list">
+            <li><span class="contact-icon" aria-hidden="true">@</span><a href="mailto:yelhssaini93@gmail.com">yelhssaini93@gmail.com</a></li>
+            <li><span class="contact-icon" aria-hidden="true">⌖</span><span>Meknès, Maroc</span></li>
+            <li><span class="contact-icon" aria-hidden="true">▣</span><span>32 ans</span></li>
+            <li><span class="contact-icon" aria-hidden="true">☎</span><a href="tel:+212661538768">06 61 53 87 68</a></li>
+          </ul>
+        </section>
+
+        <section class="side-section side-copy" aria-labelledby="skills-title">
+          <h2 id="skills-title">Compétences</h2>
+          <h3>Compétences techniques</h3>
+          <ul class="plain-list">
+            <li>Gestion des coûts et données analytiques</li>
+            <li>Achats et approvisionnement</li>
+            <li>Comptabilité et contrôle de gestion</li>
+            <li>Supply chain</li>
+          </ul>
+          <h3>Qualités professionnelles</h3>
+          <ul class="plain-list">
+            <li>Capacité d'adaptation</li>
+            <li>Rigueur et méthode</li>
+            <li>Esprit de synthèse et d'analyse</li>
+            <li>Esprit d'équipe</li>
+          </ul>
+        </section>
+
+        <section class="side-section" aria-labelledby="languages-title">
+          <h2 id="languages-title">Langues</h2>
+          <ul class="tag-list">
+            <li>Arabe</li>
+            <li>Français</li>
+            <li>Anglais</li>
+          </ul>
+        </section>
+
+        <section class="side-section" aria-labelledby="tools-title">
+          <h2 id="tools-title">Outils</h2>
+          <ul class="tag-list">
+            <li>SAP</li>
+            <li>TraceFruit</li>
+            <li>BarTender</li>
+            <li>Sage</li>
+            <li>Word</li>
+            <li>Excel</li>
+            <li>PowerPoint</li>
+            <li>Access</li>
+          </ul>
+        </section>
+
+        <section class="side-section" aria-labelledby="interests-title">
+          <h2 id="interests-title">Centres d'intérêt</h2>
+          <ul class="tag-list">
+            <li>Sport</li>
+            <li>Voyage</li>
+            <li>Lecture</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main>
+        <section class="main-section" aria-labelledby="experience-title">
+          <h2 id="experience-title">Expériences professionnelles</h2>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <h3>Résponsable station de conditionnement</h3>
+              <p class="meta">Depuis janvier 2020 <strong>· Domaines Zniber, El Hajeb</strong></p>
+              <ul>
+                <li>Management de la station de conditionnement fruits et légumes : supervision des opérations, organisation et animation des équipes, paramétrage des machines selon le mode de conditionnement.</li>
+                <li>Planification et pilotage des programmes de conditionnement en coordination avec les intervenants, dans le respect du programme commercial.</li>
+                <li>Gestion des ressources humaines : recrutement, formation et encadrement des équipes.</li>
+                <li>Gestion des stocks et approvisionnements : suivi des emballages et fournitures, supervision des stocks de matériel et de produits finis.</li>
+                <li>Reporting et traçabilité : bilans de performance, situations de stock et administration du système TraceFruit.</li>
+              </ul>
+            </li>
+            <li class="timeline-item">
+              <h3>Gestionnaire des stocks et de la main-d'œuvre</h3>
+              <p class="meta">2016 – décembre 2019 <strong>· Domaines Zniber, El Hajeb</strong></p>
+              <ul>
+                <li>Maintien de niveaux de stock optimaux pour répondre à la demande tout en maîtrisant les coûts de stockage.</li>
+                <li>Prévision des besoins avec les équipes de production et ajustement des commandes.</li>
+                <li>Gestion des commandes, suivi des réceptions et contrôle de leur conformité.</li>
+                <li>Approvisionnement sur l'ERP SAP et optimisation de l'espace de stockage.</li>
+                <li>Suivi, pointage, paiement et affectation de la main-d'œuvre par poste.</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+
+        <section class="main-section" aria-labelledby="education-title">
+          <h2 id="education-title">Diplômes et formations</h2>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <h3>Licence professionnelle en audit et contrôle de gestion</h3>
+              <p class="meta">Octobre 2017 – juillet 2018 <strong>· Faculté des sciences juridiques, économiques et sociales, Université Moulay Ismail, Meknès</strong></p>
+            </li>
+            <li class="timeline-item">
+              <h3>Certificat de spécialiste expert en Microsoft Office Excel</h3>
+              <p class="meta">Mars – avril 2016 <strong>· Microsoft Corporation, Meknès</strong></p>
+            </li>
+            <li class="timeline-item">
+              <h3>Diplôme de technicien spécialisé en gestion d'entreprise</h3>
+              <p class="meta">Septembre 2014 – juillet 2016 <strong>· OFPPT, Meknès</strong></p>
+            </li>
+            <li class="timeline-item">
+              <h3>Diplôme de technicien spécialisé en financier comptable</h3>
+              <p class="meta">Septembre 2012 – juillet 2014 <strong>· École Image, Meknès</strong></p>
+            </li>
+            <li class="timeline-item">
+              <h3>Baccalauréat en série lettres modernes</h3>
+              <p class="meta">2011 <strong>· Lycée Abderrahmane Ben Zidan, Meknès</strong></p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="main-section" aria-labelledby="software-title">
+          <h2 id="software-title">Informatique</h2>
+          <dl class="software-list">
+            <div>
+              <dt>SAP</dt>
+              <dd>Transactions de gestion des stocks, imputation des charges par centre de coûts et opérations de supply chain.</dd>
+            </div>
+            <div>
+              <dt>Bureautique</dt>
+              <dd>Documents, tableaux croisés dynamiques, formules, graphiques et présentations avec Word, Excel, PowerPoint et Access.</dd>
+            </div>
+            <div>
+              <dt>TraceFruit</dt>
+              <dd>Gestion et paramétrage du logiciel, veille sur son développement et propositions d'amélioration.</dd>
+            </div>
+            <div>
+              <dt>BarTender</dt>
+              <dd>Conception et personnalisation d'étiquettes selon les exigences des clients.</dd>
+            </div>
+          </dl>
+        </section>
+      </main>
+    </div>
+  </article>
+</body>
+</html>
