@@ -34,6 +34,12 @@
     .nav-links a { color: #dce7e2; font-size: .93rem; }
     .nav-links a:hover { color: var(--gold); }
     .nav-cta { padding: 9px 15px; border: 1px solid rgba(214,173,99,.55); border-radius: 6px; color: var(--gold) !important; }
+    .social-links { display: flex; align-items: center; gap: 7px; }
+    .social-link { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid rgba(189,211,199,.35); border-radius: 50%; transition: color .2s ease, border-color .2s ease, transform .2s ease; }
+    .social-link:hover { transform: translateY(-2px); border-color: var(--gold); color: var(--gold); }
+    .social-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .social-link svg { display: block; width: 18px; height: 18px; fill: currentColor; }
+    .social-link-whatsapp svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; }
 
     .hero { position: relative; overflow: hidden; background: var(--forest); color: #fff; }
     .hero::after { position: absolute; right: -140px; bottom: -230px; width: 520px; height: 520px; border: 1px solid rgba(189,211,199,.12); border-radius: 50%; box-shadow: 0 0 0 70px rgba(189,211,199,.025), 0 0 0 140px rgba(189,211,199,.018); content: ""; }
@@ -111,7 +117,9 @@
     .scroll-button:hover { transform: translateY(-2px); background: var(--forest-light); }
 
     @media (max-width:860px) {
-      .nav-links a:not(.nav-cta) { display: none; }
+      .nav-links > a:not(.nav-cta) { display: none; }
+      .social-links { gap: 6px; }
+      .social-link { width: 34px; height: 34px; }
       .hero-grid { grid-template-columns: 1fr; gap: 38px; padding-block: 50px 72px; }
       .portrait-wrap { justify-self: center; width: min(340px,82%); }
       .expertise-grid { grid-template-columns: 1fr; }
@@ -150,6 +158,20 @@
         <a href="#approche">Méthode</a>
         <a href="#contact">Contact</a>
         <a class="nav-cta" href="https://elhssainiyoussef-boop.github.io/cv/">Voir mon CV</a>
+        <div class="social-links" role="group" aria-label="Réseaux sociaux">
+          <a class="social-link" href="https://www.facebook.com/share/1E81ghRjtR/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Profil Facebook de Youssef El Hssaini" title="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.2 21v-8.1h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7v3.1h2.8V21h3.4z"/></svg>
+          </a>
+          <a class="social-link social-link-whatsapp" href="https://wa.me/212661538768" target="_blank" rel="noopener noreferrer" aria-label="Contacter Youssef El Hssaini sur WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.1 11.6a8.1 8.1 0 0 1-11.9 7.1L4 20l1.4-4.1a8.1 8.1 0 1 1 14.7-4.3Z"/>
+              <path d="M8.3 8.2c.2-.5.5-.5.7-.5h.5c.2 0 .3.2.4.4l.7 1.5c.1.2.1.4 0 .6l-.5.6c-.2.2-.2.3 0 .6.5.8 1.1 1.4 1.8 1.8.3.2.5.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.4.7c.2.1.4.2.4.4.1.2 0 .8-.4 1.2-.4.5-1 .7-1.6.7-.5 0-1.2-.2-2.1-.7a9.3 9.3 0 0 1-3.3-3.1c-.6-.9-.8-1.6-.8-2.1 0-.6.2-1 .6-1.2Z"/>
+            </svg>
+          </a>
+          <a class="social-link" href="https://www.linkedin.com/in/youssef-el-hssaini-b35548135" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de Youssef El Hssaini" title="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.2 8.6h-3V21h3V8.6ZM3.7 3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM21 13.8c0-3.3-1.8-4.9-4.2-4.9-1.9 0-2.8 1-3.3 1.8V8.6h-3V21h3v-6.1c0-1.6.3-3.2 2.2-3.2 1.8 0 2.1 1.2 2.1 2.8V21h3v-7.2Z"/></svg>
+          </a>
+        </div>
       </div>
     </nav>
   </header>
