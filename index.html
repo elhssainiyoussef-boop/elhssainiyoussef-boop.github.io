@@ -74,12 +74,6 @@
     .section-heading h2 { margin: 0; color: var(--forest); font-family: Georgia,serif; font-size: clamp(2rem,4vw,3.25rem); font-weight: 500; letter-spacing: -.035em; line-height: 1; }
     .section-heading p { max-width: 480px; margin: 0; color: var(--muted); }
 
-    .value-strip { display: grid; grid-template-columns: repeat(3,1fr); margin-top: 0; border: 1px solid var(--line); background: var(--paper); box-shadow: 0 18px 50px rgba(16,42,37,.10); }
-    .value { padding: 24px 28px; border-right: 1px solid var(--line); }
-    .value:last-child { border-right: 0; }
-    .value strong { display: block; color: var(--forest-light); font-family: Georgia,serif; font-size: 1.55rem; line-height: 1.15; }
-    .value span { display: block; margin-top: 8px; color: var(--muted); font-size: .88rem; }
-
     .expertise-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
     .expertise-card { min-height: 230px; padding: 26px; border: 1px solid var(--line); border-radius: 8px; background: #fff; transition: .22s ease; }
     .expertise-card:hover { transform: translateY(-5px); border-color: var(--sage); box-shadow: 0 18px 38px rgba(16,42,37,.08); }
@@ -120,9 +114,6 @@
       .nav-links a:not(.nav-cta) { display: none; }
       .hero-grid { grid-template-columns: 1fr; gap: 38px; padding-block: 50px 72px; }
       .portrait-wrap { justify-self: center; width: min(340px,82%); }
-      .value-strip { grid-template-columns: 1fr; }
-      .value { border-right: 0; border-bottom: 1px solid var(--line); }
-      .value:last-child { border-bottom: 0; }
       .expertise-grid { grid-template-columns: 1fr; }
       .approach-grid { grid-template-columns: 1fr; }
       .cv-grid { grid-template-columns: 1fr; }
@@ -228,14 +219,6 @@
   </header>
 
   <main>
-    <div class="container">
-      <div class="value-strip">
-        <div class="value"><strong>10 ans d’expérience</strong><span>En management de station de conditionnement</span></div>
-        <div class="value"><strong>Gestion des ressources</strong><span>Stocks, approvisionnements et équipes</span></div>
-        <div class="value"><strong>Performance durable</strong><span>Traçabilité, rigueur et amélioration continue</span></div>
-      </div>
-    </div>
-
     <section class="section" id="expertise">
       <div class="container">
         <div class="section-heading">
